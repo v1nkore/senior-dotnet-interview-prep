@@ -17,8 +17,8 @@
 | Тестирование | `projects/TestingLab` и тесты остальных проектов | unit, integration, Testcontainers, гонки |
 | Производительность | `projects/PerfLab` | профилирование, BenchmarkDotNet, нагрузка |
 | Наблюдаемость | `projects/ObservabilityLab`, `projects/OrderFlow` | logs, metrics, traces, propagation |
-| System design | `projects/SystemDesign` | платёжный шлюз, webhooks, лента, уведомления |
-| Behavioral | `projects/Behavioral` | STAR, решения, конфликты, инциденты |
+| System design | `projects/SystemDesign` | платёжный шлюз, webhooks, лента, уведомления; пользовательская задача, метрика результата и стоимость решения |
+| Behavioral | `projects/Behavioral` | STAR, решения, конфликты, инциденты; приоритеты и влияние на продукт |
 | Алгоритмы и коллекции | `algorithms` | сложность, массивы, строки, списки, деревья |
 | Security | банк + code review практических API | OAuth/OIDC, JWT, OWASP API, secrets, audit |
 | Сети и Linux | банк + диагностика контейнеров | DNS, TCP/TLS, timeout, connection pool |
