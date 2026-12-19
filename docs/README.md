@@ -6,7 +6,8 @@
 - `coverage.md` — связь тем с проектами и практикой.
 - `month-plan.md` — объём, последовательность и критерии готовности Senior .NET + Applied AI; исходные 30 дней оставлены как временной ориентир.
 - `applied-ai-track.md` — обязательный блок по LLM, RAG, agents, evals и AI security.
-- `interviews/2026-12-18.md` — последний учебный срез: повтор ошибок, WebhookProcessor, конкурентность PostgreSQL и integration-тестирование.
+- `interviews/2026-12-19.md` — последний учебный срез за 19–20 декабря: TCS/Lazy, Retry, SQL и устное интервью.
+- `interviews/2026-12-18.md` — учебный срез: повтор ошибок, WebhookProcessor, конкурентность PostgreSQL и integration-тестирование.
 - `interviews/2026-12-17.md` — последний диагностический смешанный mock с оценкой и разбором C# задачи.
 - `session-2026-11-27.md`, `session-2026-12-15.md` — поздние учебные срезы после последней поответной разметки.
 
