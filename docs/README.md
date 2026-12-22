@@ -6,7 +6,8 @@
 - `coverage.md` — связь тем с проектами и практикой.
 - `month-plan.md` — объём, последовательность и критерии готовности Senior .NET + Applied AI; исходные 30 дней оставлены как временной ориентир.
 - `applied-ai-track.md` — обязательный блок по LLM, RAG, agents, evals и AI security.
-- `interviews/2026-12-21-evening.md` — последний учебный срез: ImportAsync с запуском на .NET 10, SQL/устное интервью и сравнительный анализ 12–21 декабря.
+- `interviews/2026-12-22.md` — последний учебный срез: ReconcileAsync, SQL по платежным попыткам и конкурентный захват фоновой задачи.
+- `interviews/2026-12-21-evening.md` — дополнительная сессия: ImportAsync с запуском на .NET 10, SQL/устное интервью и сравнительный анализ 12–21 декабря.
 - `interviews/2026-12-21.md` — первая сессия 21 декабря: Retry, самостоятельный SQL-отчёт и System Design массовой генерации PDF/ZIP.
 - `interviews/2026-12-19.md` — учебный срез за 19–20 декабря: TCS/Lazy, Retry, SQL и устное интервью.
 - `interviews/2026-12-18.md` — учебный срез: повтор ошибок, WebhookProcessor, конкурентность PostgreSQL и integration-тестирование.
