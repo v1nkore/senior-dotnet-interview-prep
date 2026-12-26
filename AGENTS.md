@@ -9,3 +9,10 @@
 - Keep interview feedback and the next question visibly separate.
 - Announce a topic switch explicitly before the first question in the new topic, especially between Clean Architecture and DDD.
 - Do not ask the user to restate an answer that was already given correctly. Move on when they say to continue.
+
+## Current preparation workflow
+
+- Follow [docs/training-process.md](docs/training-process.md) and [docs/learning-queue.md](docs/learning-queue.md) from the next session: three parts of one session, 45 min learning including 10–15 min Applied AI, 20–30 min compact practice, 60–75 min blind interview and feedback.
+- Allow partial sessions and carry unfinished parts forward; grade every actual control answer, preserve first attempts and distinguish clarification, hints, learning, and unasked/skipped work. Never count postponed work as a failed attempt.
+- Keep AI results separate from core; do not reveal future interview questions or count same-day guided learning as independent mastery.
+- After each session update the report, metrics, coverage, learning queue and progress with evidence; keep historical metrics unchanged unless correcting a documented error.
