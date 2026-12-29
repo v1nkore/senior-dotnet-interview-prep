@@ -2,6 +2,20 @@
 
 Единый публичный репозиторий для подготовки к Senior .NET backend-интервью: учебные проекты, алгоритмы, system design, актуальный план и материалы для пробных собеседований.
 
+## Прогресс подготовки
+
+[Подробный визуальный дашборд](docs/dashboard.md) · [Текущие метрики](docs/metrics.md) · [Очередь закрепления](docs/learning-queue.md)
+
+![Общая картина подготовки](docs/assets/dashboard/overview.svg)
+
+![Динамика устных оценок и самостоятельность](docs/assets/dashboard/progress.svg)
+
+![Практика и критерии готовности](docs/assets/dashboard/practice.svg)
+
+![Что в фокусе](docs/assets/dashboard/focus.svg)
+
+![Карта тем](docs/assets/dashboard/topics.svg)
+
 ## Структура
 
 - `docs/` — [обязательный месячный план](docs/month-plan.md), [текущие метрики](docs/metrics.md), [Applied AI](docs/applied-ai-track.md), карта покрытия и служебный банк интервью.

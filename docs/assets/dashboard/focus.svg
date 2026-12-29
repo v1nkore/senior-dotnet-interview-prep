@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="195" viewBox="0 0 1200 195" role="img" aria-labelledby="title desc">
+<title id="title">Критичные проверки</title><desc id="desc">Основные незакрытые практические критерии и Applied AI.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0.00" y="0.00" width="1200.00" height="195.00" rx="18" fill="#0e121b"/>
+<rect x="16.00" y="16.00" width="1168.00" height="163.00" rx="16" fill="#171d29" stroke="#283143"/>
+<text x="34" y="47" fill="#edf1f7" font-size="24" font-weight="700" text-anchor="start">Что в фокусе</text>
+<rect x="34.00" y="62.00" width="366.00" height="74.00" rx="9" fill="#0e121b" stroke="#283143"/>
+<text x="46" y="88" fill="#edf1f7" font-size="18" font-weight="700" text-anchor="start">Сети и Linux</text>
+<text x="46" y="112" fill="#a3afbf" font-size="15" font-weight="400" text-anchor="start">TCP / TLS, диагностика и команды</text>
+<rect x="415.00" y="62.00" width="366.00" height="74.00" rx="9" fill="#0e121b" stroke="#283143"/>
+<text x="427" y="88" fill="#edf1f7" font-size="18" font-weight="700" text-anchor="start">SQL / PostgreSQL</text>
+<text x="427" y="112" fill="#a3afbf" font-size="15" font-weight="400" text-anchor="start">Первая корректная сдача и реальный запуск</text>
+<rect x="796.00" y="62.00" width="366.00" height="74.00" rx="9" fill="#0e121b" stroke="#283143"/>
+<text x="808" y="88" fill="#edf1f7" font-size="18" font-weight="700" text-anchor="start">Async / тестирование</text>
+<text x="808" y="112" fill="#a3afbf" font-size="15" font-weight="400" text-anchor="start">Самостоятельный конкурентный тест</text>
+<text x="34" y="159" fill="#b8a7ff" font-size="17" font-weight="400" text-anchor="start">Applied AI: отдельный трек; подробности в карте тем и AI-плане.</text>
+</g></svg>
