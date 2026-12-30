@@ -177,10 +177,16 @@ v.save('topics.svg')
 v=SVG(1200,195,'Критичные проверки','Основные незакрытые практические критерии и Applied AI.')
 v.card(16,16,1168,163);v.text(34,47,'Что в фокусе',24,FG,700)
 focus=[]
-if any(t[0]=='Сети и Linux' and status(t[2])[0]=='Пробелы' for t in topics):focus.append(('Сети и Linux','TCP / TLS, диагностика и команды'))
-if not sql_ok:focus.append(('SQL / PostgreSQL','Первая корректная сдача и реальный запуск'))
-if not integration:focus.append(('Async / тестирование','Самостоятельный конкурентный тест'))
-if not mock:focus.append(('System design / mock','Самостоятельное комплексное решение'))
+# Session-specific priorities are maintained in metrics.md; use readiness
+# criteria as fallback for older versions of the document.
+if any(r[0]=='Фокус следующего занятия' for r in summary):
+    focus=[tuple(item.strip().split(' — ',1)) for item in get('Фокус следующего занятия').split(';') if item.strip()]
+    if any(len(pair)!=2 for pair in focus):raise ValueError('Invalid focus entry')
+else:
+    if any(t[0]=='Сети и Linux' and status(t[2])[0]=='Пробелы' for t in topics):focus.append(('Сети и Linux','TCP / TLS, диагностика и команды'))
+    if not sql_ok:focus.append(('SQL / PostgreSQL','Первая корректная сдача и реальный запуск'))
+    if not integration:focus.append(('Async / тестирование','Самостоятельный конкурентный тест'))
+    if not mock:focus.append(('System design / mock','Самостоятельное комплексное решение'))
 while len(focus)<3:
     focus.append(('Отложенное закрепление','Следующий контроль из очереди'))
 focus=focus[:3]
