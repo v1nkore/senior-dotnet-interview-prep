@@ -33,7 +33,7 @@
 <text x="1164" y="206" fill="#f0bb73" font-size="16" font-weight="700" text-anchor="end">Открыто</text>
 <line x1="580" y1="219" x2="1164" y2="219" stroke="#283143" stroke-width="1"/>
 <text x="580" y="245" fill="#edf1f7" font-size="18" font-weight="400" text-anchor="start">Самостоятельный system design</text>
-<text x="1164" y="245" fill="#8eb4ff" font-size="16" font-weight="700" text-anchor="end">См. метрики</text>
+<text x="1164" y="245" fill="#8eb4ff" font-size="16" font-weight="700" text-anchor="end">С подсказками</text>
 <line x1="580" y1="258" x2="1164" y2="258" stroke="#283143" stroke-width="1"/>
 <text x="580" y="284" fill="#edf1f7" font-size="18" font-weight="400" text-anchor="start">Полный смешанный mock</text>
 <text x="1164" y="284" fill="#f0bb73" font-size="16" font-weight="700" text-anchor="end">Открыто</text>

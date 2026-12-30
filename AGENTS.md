@@ -12,7 +12,9 @@
 
 ## Current preparation workflow
 
-- Follow [docs/training-process.md](docs/training-process.md) and [docs/learning-queue.md](docs/learning-queue.md) from the next session: three parts of one session, 45 min learning including 10–15 min Applied AI, 20–30 min compact practice, 60–75 min blind interview and feedback.
+- Follow [docs/training-process.md](docs/training-process.md) and [docs/learning-queue.md](docs/learning-queue.md): three parts of one session, 35–45 min learning including 10–15 min Applied AI, 40–50 min overall practice (one compact task 20–30 min plus independent test/run or experiment), 55–65 min blind interview and feedback, adapt to time and energy.
+- Keep only three active P0 outcome tracks from the queue: SQL on PostgreSQL, concurrent integration test, independent system design. Rotate the remaining topics and review the 5–7-session [cycle targets](docs/month-plan.md#контрольный-цикл-после-30-декабря); do not mark a target complete without evidence. Study 2–3 weak mechanisms and AI each full session; include STAR and audit breadth/transfer every three full sessions. Run a blind mixed mock every 3–5 full sessions, withholding solutions until submission.
+- Capture first submissions, self-authored vs provided tests, actual runtime/database/output and elapsed time when available. Run safe local experiments, distinguish simulation from actual integration; no new practice result or score for a plan change.
 - Allow partial sessions and carry unfinished parts forward; grade every actual control answer, preserve first attempts and distinguish clarification, hints, learning, and unasked/skipped work. Never count postponed work as a failed attempt.
 - Keep AI results separate from core; do not reveal future interview questions or count same-day guided learning as independent mastery.
 - After each session update the report, metrics, coverage, learning queue and progress with evidence; keep historical metrics unchanged unless correcting a documented error.

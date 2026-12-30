@@ -154,7 +154,7 @@ for i,(tag,ok,total) in enumerate([('C#',cs_ok,cs_n),('SQL',sql_ok,sql_n)]):
 v.text(34,270,f'C# после ревью: {corrected} с подтверждённым запуском.',16,MUTED)
 v.text(34,292,'SQL: первая сдача ≠ исправленный запрос.',16,MUTED)
 v.text(580,49,'Критерии готовности',24,FG,700)
-checks=[('Закрепление всех тем','Не подсчитано',GOLD),('C# — повтор самостоятельной сдачи',f'{cs_ok} корректная' if cs_ok==1 else f'{cs_ok} корректных',BLUE if cs_ok else GOLD),('SQL — первая сдача и PostgreSQL','Проверить запуск' if sql_ok else 'Открыто',GOLD),('Конкурентный integration-тест','См. метрики' if integration else 'Открыто',BLUE if integration else GOLD),('Самостоятельный system design','С подсказками' if design and 'с подсказками' in get('Развёрнутый system design') else 'См. метрики' if design else 'Открыто',BLUE if design else GOLD),('Полный смешанный mock',f'{mock} проведено' if mock else 'Открыто',TEAL if mock else GOLD)]
+checks=[('Закрепление всех тем','Не подсчитано',GOLD),('C# — повтор самостоятельной сдачи',f'{cs_ok} корректная' if cs_ok==1 else f'{cs_ok} корректных',BLUE if cs_ok else GOLD),('SQL — первая сдача и PostgreSQL','Проверить запуск' if sql_ok else 'Открыто',GOLD),('Конкурентный integration-тест','См. метрики' if integration else 'Открыто',BLUE if integration else GOLD),('Самостоятельный system design','С подсказками' if design and 'подсказк' in get('Развёрнутый system design') else 'См. метрики' if design else 'Открыто',BLUE if design else GOLD),('Полный смешанный mock',f'{mock} проведено' if mock else 'Открыто',TEAL if mock else GOLD)]
 for i,(l,r,c) in enumerate(checks):
     yy=89+i*39;v.text(580,yy,l,18,FG);v.text(1164,yy,r,16,c,700,'end')
     if i<5:v.line(580,yy+13,1164,yy+13)
@@ -177,10 +177,11 @@ v.save('topics.svg')
 v=SVG(1200,195,'Критичные проверки','Основные незакрытые практические критерии и Applied AI.')
 v.card(16,16,1168,163);v.text(34,47,'Что в фокусе',24,FG,700)
 focus=[]
-# Session-specific priorities are maintained in metrics.md; use readiness
+# Cycle/session priorities are maintained in metrics.md; use readiness
 # criteria as fallback for older versions of the document.
-if any(r[0]=='Фокус следующего занятия' for r in summary):
-    focus=[tuple(item.strip().split(' — ',1)) for item in get('Фокус следующего занятия').split(';') if item.strip()]
+focus_key=next((key for key in ('Фокус ближайшего цикла','Фокус следующего занятия') if any(r[0]==key for r in summary)),None)
+if focus_key:
+    focus=[tuple(item.strip().split(' — ',1)) for item in get(focus_key).split(';') if item.strip()]
     if any(len(pair)!=2 for pair in focus):raise ValueError('Invalid focus entry')
 else:
     if any(t[0]=='Сети и Linux' and status(t[2])[0]=='Пробелы' for t in topics):focus.append(('Сети и Linux','TCP / TLS, диагностика и команды'))
