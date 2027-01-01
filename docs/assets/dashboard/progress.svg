@@ -16,30 +16,30 @@
 <text x="76" y="158" fill="#a3afbf" font-size="14" font-weight="400" text-anchor="end">7,5</text>
 <line x1="88" y1="105.0" x2="636" y2="105.0" stroke="#283143" stroke-width="1"/>
 <text x="76" y="110" fill="#a3afbf" font-size="14" font-weight="400" text-anchor="end">10</text>
-<rect x="101.25" y="152.50" width="42.00" height="142.50" rx="5" fill="#6983b9"/>
-<text x="122" y="144" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="middle">7,5</text>
-<text x="122" y="318" fill="#a3afbf" font-size="13" font-weight="400" text-anchor="middle">22.12 II</text>
-<rect x="169.75" y="143.00" width="42.00" height="152.00" rx="5" fill="#6983b9"/>
-<text x="191" y="135" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="middle">8</text>
-<text x="191" y="318" fill="#a3afbf" font-size="13" font-weight="400" text-anchor="middle">23.12</text>
-<rect x="238.25" y="162.00" width="42.00" height="133.00" rx="5" fill="#6983b9"/>
-<text x="259" y="154" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="middle">7</text>
-<text x="259" y="318" fill="#a3afbf" font-size="13" font-weight="400" text-anchor="middle">24.12</text>
-<rect x="306.75" y="173.40" width="42.00" height="121.60" rx="5" fill="#6983b9"/>
-<text x="328" y="165" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="middle">6,4</text>
-<text x="328" y="318" fill="#a3afbf" font-size="13" font-weight="400" text-anchor="middle">25.12</text>
-<rect x="375.25" y="201.90" width="42.00" height="93.10" rx="5" fill="#6983b9"/>
-<text x="396" y="194" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="middle">4,9</text>
-<text x="396" y="318" fill="#a3afbf" font-size="13" font-weight="400" text-anchor="middle">26.12</text>
-<rect x="443.75" y="146.80" width="42.00" height="148.20" rx="5" fill="#6983b9"/>
-<text x="465" y="139" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="middle">7,8</text>
-<text x="465" y="318" fill="#a3afbf" font-size="13" font-weight="400" text-anchor="middle">28.12</text>
-<rect x="512.25" y="137.30" width="42.00" height="157.70" rx="5" fill="#6983b9"/>
-<text x="533" y="129" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="middle">8,3</text>
-<text x="533" y="318" fill="#a3afbf" font-size="13" font-weight="400" text-anchor="middle">29.12</text>
-<rect x="580.75" y="152.50" width="42.00" height="142.50" rx="5" fill="#62e1b8"/>
-<text x="602" y="144" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="middle">7,5</text>
-<text x="602" y="318" fill="#a3afbf" font-size="13" font-weight="400" text-anchor="middle">30.12</text>
+<rect x="101.25" y="143.00" width="42.00" height="152.00" rx="5" fill="#6983b9"/>
+<text x="122" y="135" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="middle">8</text>
+<text x="122" y="318" fill="#a3afbf" font-size="13" font-weight="400" text-anchor="middle">23.12</text>
+<rect x="169.75" y="162.00" width="42.00" height="133.00" rx="5" fill="#6983b9"/>
+<text x="191" y="154" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="middle">7</text>
+<text x="191" y="318" fill="#a3afbf" font-size="13" font-weight="400" text-anchor="middle">24.12</text>
+<rect x="238.25" y="173.40" width="42.00" height="121.60" rx="5" fill="#6983b9"/>
+<text x="259" y="165" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="middle">6,4</text>
+<text x="259" y="318" fill="#a3afbf" font-size="13" font-weight="400" text-anchor="middle">25.12</text>
+<rect x="306.75" y="201.90" width="42.00" height="93.10" rx="5" fill="#6983b9"/>
+<text x="328" y="194" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="middle">4,9</text>
+<text x="328" y="318" fill="#a3afbf" font-size="13" font-weight="400" text-anchor="middle">26.12</text>
+<rect x="375.25" y="146.80" width="42.00" height="148.20" rx="5" fill="#6983b9"/>
+<text x="396" y="139" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="middle">7,8</text>
+<text x="396" y="318" fill="#a3afbf" font-size="13" font-weight="400" text-anchor="middle">28.12</text>
+<rect x="443.75" y="137.30" width="42.00" height="157.70" rx="5" fill="#6983b9"/>
+<text x="465" y="129" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="middle">8,3</text>
+<text x="465" y="318" fill="#a3afbf" font-size="13" font-weight="400" text-anchor="middle">29.12</text>
+<rect x="512.25" y="152.50" width="42.00" height="142.50" rx="5" fill="#6983b9"/>
+<text x="533" y="144" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="middle">7,5</text>
+<text x="533" y="318" fill="#a3afbf" font-size="13" font-weight="400" text-anchor="middle">30.12</text>
+<rect x="580.75" y="143.00" width="42.00" height="152.00" rx="5" fill="#62e1b8"/>
+<text x="602" y="135" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="middle">8</text>
+<text x="602" y="318" fill="#a3afbf" font-size="13" font-weight="400" text-anchor="middle">01.01</text>
 <text x="34" y="347" fill="#a3afbf" font-size="15" font-weight="400" text-anchor="start">Разные выборки вопросов — не процент готовности.</text>
 <text x="700" y="47" fill="#edf1f7" font-size="24" font-weight="700" text-anchor="start">Самостоятельность ответов</text>
 <text x="700" y="72" fill="#a3afbf" font-size="17" font-weight="400" text-anchor="start">Сравнение двух периодов учёта</text>
@@ -49,23 +49,23 @@
 <rect x="872.86" y="116.00" width="186.51" height="14.00" rx="2" fill="#8eb4ff"/>
 <rect x="1059.37" y="116.00" width="103.11" height="14.00" rx="2" fill="#f0bb73"/>
 <rect x="1162.48" y="116.00" width="1.52" height="14.00" rx="2" fill="#f29c9b"/>
-<text x="700" y="168" fill="#a3afbf" font-size="15" font-weight="400" text-anchor="start">С 28.12 · 38 ответов</text>
-<text x="1164" y="168" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="end">71,1% S+Q</text>
-<rect x="700.00" y="179.00" width="195.37" height="14.00" rx="2" fill="#62e1b8"/>
-<rect x="895.37" y="179.00" width="134.32" height="14.00" rx="2" fill="#8eb4ff"/>
-<rect x="1029.68" y="179.00" width="61.05" height="14.00" rx="2" fill="#f0bb73"/>
-<rect x="1090.74" y="179.00" width="73.26" height="14.00" rx="2" fill="#f29c9b"/>
+<text x="700" y="168" fill="#a3afbf" font-size="15" font-weight="400" text-anchor="start">С 28.12 · 49 ответов</text>
+<text x="1164" y="168" fill="#edf1f7" font-size="16" font-weight="700" text-anchor="end">71,4% S+Q</text>
+<rect x="700.00" y="179.00" width="189.39" height="14.00" rx="2" fill="#62e1b8"/>
+<rect x="889.39" y="179.00" width="142.04" height="14.00" rx="2" fill="#8eb4ff"/>
+<rect x="1031.43" y="179.00" width="47.35" height="14.00" rx="2" fill="#f0bb73"/>
+<rect x="1078.78" y="179.00" width="85.22" height="14.00" rx="2" fill="#f29c9b"/>
 <rect x="700.00" y="229.00" width="10.00" height="10.00" rx="2" fill="#62e1b8"/>
-<text x="717" y="241" fill="#edf1f7" font-size="20" font-weight="700" text-anchor="start">42,1%</text>
+<text x="717" y="241" fill="#edf1f7" font-size="20" font-weight="700" text-anchor="start">40,8%</text>
 <text x="717" y="260" fill="#a3afbf" font-size="14" font-weight="400" text-anchor="start">S · Самостоятельно</text>
 <rect x="936.00" y="229.00" width="10.00" height="10.00" rx="2" fill="#8eb4ff"/>
-<text x="953" y="241" fill="#edf1f7" font-size="20" font-weight="700" text-anchor="start">28,9%</text>
+<text x="953" y="241" fill="#edf1f7" font-size="20" font-weight="700" text-anchor="start">30,6%</text>
 <text x="953" y="260" fill="#a3afbf" font-size="14" font-weight="400" text-anchor="start">Q · После уточнения</text>
 <rect x="700.00" y="277.00" width="10.00" height="10.00" rx="2" fill="#f0bb73"/>
-<text x="717" y="289" fill="#edf1f7" font-size="20" font-weight="700" text-anchor="start">13,2%</text>
+<text x="717" y="289" fill="#edf1f7" font-size="20" font-weight="700" text-anchor="start">10,2%</text>
 <text x="717" y="308" fill="#a3afbf" font-size="14" font-weight="400" text-anchor="start">H · С подсказкой</text>
 <rect x="936.00" y="277.00" width="10.00" height="10.00" rx="2" fill="#f29c9b"/>
-<text x="953" y="289" fill="#edf1f7" font-size="20" font-weight="700" text-anchor="start">15,8%</text>
+<text x="953" y="289" fill="#edf1f7" font-size="20" font-weight="700" text-anchor="start">18,4%</text>
 <text x="953" y="308" fill="#a3afbf" font-size="14" font-weight="400" text-anchor="start">N · Не разобрано</text>
 <text x="700" y="347" fill="#a3afbf" font-size="15" font-weight="400" text-anchor="start">S + Q — без существенной подсказки.</text>
 </g></svg>
